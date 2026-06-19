@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b1b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="350" rx="180" ry="60" fill="#dc2626" opacity="0.05"/>
+  <circle cx="320" cy="340" r="15" fill="#a8a29e" opacity="0.4"/>
+  <circle cx="360" cy="355" r="12" fill="#a8a29e" opacity="0.3"/>
+  <circle cx="440" cy="345" r="18" fill="#a8a29e" opacity="0.35"/>
+  <circle cx="480" cy="360" r="10" fill="#a8a29e" opacity="0.25"/>
+  <circle cx="280" cy="355" r="8" fill="#a8a29e" opacity="0.2"/>
+  <circle cx="520" cy="340" r="14" fill="#a8a29e" opacity="0.3"/>
+  <rect x="330" y="330" width="140" height="4" rx="2" fill="#dc2626" opacity="0.15"/>
+  <rect x="280" y="342" width="240" height="3" rx="1.5" fill="#dc2626" opacity="0.1"/>
+  <ellipse cx="400" cy="360" rx="100" ry="15" fill="#dc2626" opacity="0.08"/>
+  <circle cx="380" cy="350" r="20" fill="#dc2626" opacity="0.05"/>
+  <circle cx="420" cy="348" r="16" fill="#dc2626" opacity="0.04"/>
+  <circle cx="340" cy="358" r="12" fill="#dc2626" opacity="0.06"/>
+  <circle cx="460" cy="352" r="14" fill="#dc2626" opacity="0.05"/>
+  <text x="400" y="460" text-anchor="middle" fill="#94a3b8" font-size="20" font-family="sans-serif">Assainissement</text>
+  <text x="400" y="490" text-anchor="middle" fill="#64748b" font-size="14" font-family="sans-serif">Dépôt de déchets - Souk Hebdomadaire</text>
+  <circle cx="120" cy="400" r="3" fill="#dc2626" opacity="0.3"/>
+  <circle cx="680" cy="410" r="4" fill="#dc2626" opacity="0.25"/>
+  <circle cx="200" cy="420" r="2" fill="#dc2626" opacity="0.2"/>
+  <circle cx="600" cy="415" r="3" fill="#dc2626" opacity="0.15"/>
+</svg>

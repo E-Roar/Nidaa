@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e3b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    <linearGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="100" r="50" fill="url(#sun)"/>
+  <circle cx="650" cy="100" r="20" fill="#fbbf24" opacity="0.6"/>
+  <line x1="300" y1="480" x2="300" y2="250" stroke="#78350f" stroke-width="8"/>
+  <path d="M300 270 Q260 230 230 240" stroke="#166534" stroke-width="6" fill="none"/>
+  <path d="M300 280 Q340 240 370 250" stroke="#166534" stroke-width="6" fill="none"/>
+  <path d="M300 300 Q250 270 220 285" stroke="#15803d" stroke-width="5" fill="none"/>
+  <path d="M300 310 Q350 280 380 295" stroke="#15803d" stroke-width="5" fill="none"/>
+  <path d="M300 250 Q280 210 260 215" stroke="#166534" stroke-width="5" fill="none"/>
+  <path d="M300 260 Q320 210 340 215" stroke="#166534" stroke-width="5" fill="none"/>
+  <ellipse cx="300" cy="380" rx="60" ry="100" fill="#166534" opacity="0.15"/>
+  <line x1="500" y1="470" x2="500" y2="300" stroke="#78350f" stroke-width="6"/>
+  <path d="M500 320 Q470 290 450 300" stroke="#15803d" stroke-width="5" fill="none"/>
+  <path d="M500 330 Q530 300 550 310" stroke="#15803d" stroke-width="5" fill="none"/>
+  <ellipse cx="500" cy="400" rx="40" ry="70" fill="#166534" opacity="0.1"/>
+  <text x="400" y="540" text-anchor="middle" fill="#94a3b8" font-size="20" font-family="sans-serif">Espaces Verts</text>
+  <text x="400" y="570" text-anchor="middle" fill="#64748b" font-size="14" font-family="sans-serif">Palmiers malades - Oasis de Merzouga</text>
+</svg>
